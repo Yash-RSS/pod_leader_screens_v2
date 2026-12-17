@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Pod Leader Ops Hub",
+    "slug": "pod-leader-mobile-ops-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "podleader",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF6EB"
+      }
+    },
+    "plugins": ["expo-router"]
+  }
+}
